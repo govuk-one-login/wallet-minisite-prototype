@@ -1,0 +1,41 @@
+{% extends "layouts/main.html" %}
+
+{% set pageName = "Child template" %}
+
+{% block content %}
+
+<div class="govuk-width-container">
+  <main class="govuk-main-wrapper">
+    <div class="govuk-grid-row">
+      <div class="govuk-grid-column-two-thirds">
+        <div class="impact-header">
+          <h1 class="govuk-heading-xl govuk-!-margin-bottom-6">How GOV.UK Wallet keeps your information safe</h1>
+          <p class="govuk-body-l">
+            A summary of the features that protect your privacy when using GOV.UK Wallet. 
+          </p>
+        </div>
+        <div class="govspeak govuk-!-margin-top-6">
+          <h2 class="govuk-heading-l">Only you can add your documents </h2>
+          <p>Before you can add a document to your GOV.UK Wallet you must:</p>
+          <ul class="govuk-list govuk-list--bullet">
+            <li>prove your identity with GOV.UK One Login</li>
+            <li>authenticate with your face, fingerprint or phone passcode</li>
+          </ul>
+          <p>This makes sure no one else could add your document to their wallet.</p>
+          <h2 class="govuk-heading-l">Only you can view and use your documents </h2>
+          <p>You must authenticate with your face, fingerprint or phone passcode each time you view or use one of your documents.</p>
+          <p>Whenever you use a document your face will also be checked against your photo on the document.</p>
+          <p>This makes sure no one else can use your documents.</p>
+          <h2 class="govuk-heading-l">Your documents are stored locally on your phone</h2>
+          <p>Documents in your GOV.UK Wallet are stored securely on your phone, rather than in a centralised database.</p>
+          <p>No one else has access to the documents in your GOV.UK Wallet. This includes the GOV.UK Wallet team, other government departments and the police.</p>
+          <h2 class="govuk-heading-l">Your documents are encrypted</h2>
+          <p>The documents in your GOV.UK Wallet are protected by encryption. Only you can decrypt your documents by authenticating with your face, fingerprint or phone passcode.</p>
+          <p>If someone steals or hacks into your phone they cannot access your documents or the details on them.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+{% endblock %}
